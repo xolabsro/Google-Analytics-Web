@@ -1,0 +1,5 @@
+# Store text as LF and use Git's native line endings on checkout.
+* text=auto
+*.xojo_code text
+*.xojo_project text
+*.xojo_resources binary
